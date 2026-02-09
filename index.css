@@ -1,0 +1,87 @@
+
+body {
+    margin: 50px 50px 0px 50px;
+    padding: 0px;
+    background-color: #1f2937;
+    display: flex;
+    flex-direction: column;
+}
+
+
+p {
+    color: #d3cdcd;
+}
+
+#ps{
+    display: flex;
+    margin: 10px;
+    margin-left: 0px;
+}
+
+#ps1, #ps2 {
+    background-color: #273549;
+    color: #10b981;
+    text-shadow: 0px 0px 1px white;
+    letter-spacing: 1px;
+}
+#ps1:active,#ps2:active {
+    background-color:#2f415b;
+}
+#ps2{
+    margin-left: 15px;
+}
+
+#hd {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Josefin Sans",Impact, sans-serif;
+    font-weight:400;
+    text-shadow: 1px 1px 1px black;
+    color: white;
+}
+
+span{
+    color: #10b981;
+}
+
+#hr {
+    border: 1px solid #d3cdcd;
+}
+.box {
+    border: 1px solid black;
+    border-radius: 6px ;
+    margin-top: 5px;
+    justify-content: space-around;
+    width: 190px;
+    height: 27px;
+    padding: 5px;
+    padding-top: 8px;
+    text-align: center;
+    line-height: 20px;
+}
+#gp {
+    background-color: #10b981;
+    border: none;
+    border-radius: 6px ;
+    margin-top: 20px;
+    margin-left: 0px;
+    width: 150px;
+    height: 27px;
+    padding: 5px;
+    padding-top: 8px;
+    text-align: center;
+    color: white;
+    line-height: 20px;
+}
+
+#gp:active {
+    background-color: #0e9568;
+}
+#bord {
+    padding: 30px;
+    margin: 30px;
+    border: 1px solid #d3cdcd;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
